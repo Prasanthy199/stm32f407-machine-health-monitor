@@ -1,0 +1,7 @@
+Debug/
+Release/
+*.launch
+.metadata/
+.settings/
+*.bak
+*.mxproject
